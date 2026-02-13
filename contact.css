@@ -1,0 +1,57 @@
+.contact-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.contact-form {
+  width: 80%;
+  max-width: 900px;
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.box {
+  border: 2px solid #999;
+  padding: 20px;
+  width: 40%;
+  min-width: 280px;
+  background-color: #ffffff;
+  position: relative;
+}
+
+.box legend {
+  font-weight: bold;
+  font-size: 22px;
+  background-color: #999999;
+  padding: 0 10px;
+  position: absolute;
+  top: -15px;
+  left: 15px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 95%;
+  padding: 8px;
+  font-size: 18px;
+  margin-top: 5px;
+}
+
+.submit-btn {
+  margin-top: 20px;
+  padding: 10px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  border: 2px solid #777;
+  cursor: pointer;
+}

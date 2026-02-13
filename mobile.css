@@ -1,0 +1,32 @@
+@media (max-width: 900px) {
+
+  header h1 {
+    font-size: 35px;
+  }
+
+  .news-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .news-card {
+    width: 100%;
+  }
+
+  .news-card h2 {
+    font-size: 35px;
+  }
+
+  .contact-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .box {
+    width: 90%;
+  }
+
+  .submit-btn {
+    width: 200px;
+  }
+}
